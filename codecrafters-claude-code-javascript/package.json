@@ -1,0 +1,9 @@
+{
+  "name": "@codecrafters/claude-code",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "openai": "^6.27.0"
+  }
+}
